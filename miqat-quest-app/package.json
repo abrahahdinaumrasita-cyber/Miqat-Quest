@@ -1,0 +1,12 @@
+{
+  "name": "miqat-quest",
+  "version": "1.0.0",
+  "description": "Miqat Quest - alarm salat 5 menit sebelum azan dengan tantangan falak",
+  "scripts": { "sync": "cap sync android", "open": "cap open android" },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/local-notifications": "^6.1.0"
+  },
+  "devDependencies": { "@capacitor/cli": "^6.1.2" }
+}
